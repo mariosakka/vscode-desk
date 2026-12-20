@@ -5,6 +5,9 @@ const CopyPlugin = require('copy-webpack-plugin');
 module.exports = {
   target: 'web',
   mode: 'none',
+  // Minified output rendered nothing in the e2e sidebar tests with current dependency
+  // versions; unminified output renders correctly.
+  optimization: { minimize: false },
   entry: './src/webview/sidebar/index.tsx',
   output: {
     path: path.resolve(__dirname, 'out', 'webview', 'sidebar'),
