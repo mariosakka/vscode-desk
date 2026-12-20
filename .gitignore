@@ -1,6 +1,5 @@
 node_modules/
 out/
-package-lock.json
 *.vsix
 docs/superpowers/*
 !docs/superpowers/specs/
