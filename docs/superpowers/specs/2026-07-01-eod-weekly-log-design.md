@@ -110,4 +110,4 @@ Sections with zero items print `nimic` instead of a blank.
 3. Invoke `slack-work-communication` with the log output as the message body
 4. On confirmed send, run `<log> clear`
 
-`slack-work-communication` handles channel routing (`#zdev-status` for EOD, `#zdev-weekly` for weekly), the confirmation gate, and the Slack MCP call.
+`slack-work-communication` handles channel routing (`#status` for EOD, `#weekly` for weekly), the confirmation gate, and the Slack MCP call.
