@@ -19,3 +19,7 @@ package-lock.json
 
 # Source maps
 out/**/*.map
+
+# Plugin metadata and skills (not part of the extension)
+.claude-plugin/
+skills/

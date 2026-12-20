@@ -1,0 +1,7 @@
+{
+  "name": "desk",
+  "description": "Skills for the Desk VS Code extension: record PR reviews as pages via the Desk MCP server",
+  "author": { "name": "mariosakka" },
+  "license": "MIT",
+  "skills": "./skills/"
+}

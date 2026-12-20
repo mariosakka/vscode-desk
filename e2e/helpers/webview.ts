@@ -8,7 +8,7 @@ function read(rel: string): string {
 }
 
 function stripCsp(html: string): string {
-  return html.replace(/<meta\s+http-equiv="Content-Security-Policy"[\s\S]*?>/g, '');
+  return html.replace(/<meta\s+http-equiv="?Content-Security-Policy"?[\s\S]*?>/g, '');
 }
 
 // Inlined before any page scripts — acquireVsCodeApi must exist before the webview IIFE runs.
@@ -32,7 +32,7 @@ export function buildSidebarHtml(): string {
   const js = read('sidebar/index.js');
 
   return html
-    .replace('<link rel="stylesheet" href="${cssUri}">', () => `<style>${css}</style>`)
+    .replace(/<link rel="?stylesheet"? href="\$\{cssUri\}">/, () => `<style>${css}</style>`)
     .replace(
       '<script nonce="${nonce}" src="${scriptUri}"></script>',
       () => `${VSCODE_MOCK_SCRIPT}\n<script>${js}</script>`,
