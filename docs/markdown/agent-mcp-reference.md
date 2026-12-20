@@ -764,7 +764,7 @@ Returns the current team workflow configuration.
 ```json
 {
   "slack": {
-    "status":  "#zdev-status",
+    "status":  "#status",
     "general": "#general",
     "weekly":  "#weekly",
     "pulse":   "#pulse",
