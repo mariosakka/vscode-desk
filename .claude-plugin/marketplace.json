@@ -1,0 +1,11 @@
+{
+  "name": "desk",
+  "owner": { "name": "mariosakka" },
+  "plugins": [
+    {
+      "name": "desk",
+      "source": "./",
+      "description": "Skills for the Desk VS Code extension: record PR reviews as pages via the Desk MCP server"
+    }
+  ]
+}

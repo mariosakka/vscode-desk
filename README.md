@@ -134,6 +134,15 @@ Required fields: `name` (kebab-case), `description`. Optional: `triggers`, `agen
 
 ---
 
+### Claude Code plugin
+
+The repo is also a Claude Code plugin marketplace with a `desk` plugin (skills for the Desk MCP tools, such as `desk-pr-reviews`):
+
+```
+/plugin marketplace add mariosakka/vscode-desk
+/plugin install desk@desk
+```
+
 ## Configuration
 
 | Setting | Default | Description |
